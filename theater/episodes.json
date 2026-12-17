@@ -1,0 +1,64 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-17T12:00:00Z",
+ "unlockAds": 2,
+ "episodes": [
+  {
+   "id": "gen-001",
+   "order": 1,
+   "testament": "OT",
+   "series": "genesis",
+   "free": true,
+   "title": {
+    "ko": "빛이 있으라",
+    "en": "Let There Be Light",
+    "es": "Sea la luz",
+    "pt": "Haja luz",
+    "zh": "要有光",
+    "zht": "要有光"
+   },
+   "passages": [
+    {
+     "book": "gen",
+     "from": [
+      1,
+      1
+     ],
+     "to": [
+      2,
+      3
+     ],
+     "focus": [
+      1,
+      3
+     ]
+    }
+   ],
+   "duration": 165,
+   "thumb": "theater/gen-001/thumb.jpg",
+   "video": {
+    "ko": "theater/gen-001/ko.mp4",
+    "en": "theater/gen-001/en.mp4",
+    "es": "theater/gen-001/es.mp4",
+    "pt": "theater/gen-001/pt.mp4",
+    "zh": "theater/gen-001/zh.mp4",
+    "zht": "theater/gen-001/zht.mp4"
+   },
+   "youtube": {
+    "ko": null,
+    "en": null
+   },
+   "publishedAt": "2026-12-19T10:00:00Z",
+   "openAt": "2026-12-19T10:00:00Z",
+   "state": "published",
+   "thumbs": {
+    "ko": "theater/gen-001/thumb.ko.jpg",
+    "en": "theater/gen-001/thumb.en.jpg",
+    "es": "theater/gen-001/thumb.es.jpg",
+    "pt": "theater/gen-001/thumb.pt.jpg",
+    "zh": "theater/gen-001/thumb.zh.jpg",
+    "zht": "theater/gen-001/thumb.zht.jpg"
+   }
+  }
+ ]
+}
