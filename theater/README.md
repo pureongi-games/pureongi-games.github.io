@@ -6,3 +6,4 @@
 - 전체 편은 앱 전용입니다. YouTube에는 40~60초 예고편만 올립니다.
 - 회차 내리기: 그 회차의 `state` 를 `"hidden"` 으로 바꿉니다.
 - Bíblia Livre © Diego Santos, Mario Sérgio e Marco Teles — CC BY 3.0 BR. 그림·소리는 모두 코드로 만들었습니다.
+- `youtube.ko/en` 는 YouTube 예고편(40~60초) id 입니다(전체 편 아님).
