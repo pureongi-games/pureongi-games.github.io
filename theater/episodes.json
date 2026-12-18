@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18T00:00:00Z",
+ "updated": "2026-12-18T15:20:22Z",
  "unlockAds": 2,
  "episodes": [
   {
@@ -35,29 +35,29 @@
     }
    ],
    "duration": 165,
-   "thumb": "theater/gen-001/thumb.jpg",
+   "thumb": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.jpg",
    "video": {
-    "ko": "theater/gen-001/ko.mp4",
-    "en": "theater/gen-001/en.mp4",
-    "es": "theater/gen-001/es.mp4",
-    "pt": "theater/gen-001/pt.mp4",
-    "zh": "theater/gen-001/zh.mp4",
-    "zht": "theater/gen-001/zht.mp4"
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/ko.mp4",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/en.mp4",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/es.mp4",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/pt.mp4",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/zh.mp4",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/zht.mp4"
    },
    "youtube": {
     "ko": "zFlKdMwEQkQ",
     "en": "v56PM1BgBfo"
    },
-   "publishedAt": "2026-12-19T10:00:00Z",
-   "openAt": "2026-12-19T10:00:00Z",
-   "state": "hidden",
+   "publishedAt": "2026-12-18T15:18:00Z",
+   "openAt": "2026-12-18T15:18:00Z",
+   "state": "published",
    "thumbs": {
-    "ko": "theater/gen-001/thumb.ko.jpg",
-    "en": "theater/gen-001/thumb.en.jpg",
-    "es": "theater/gen-001/thumb.es.jpg",
-    "pt": "theater/gen-001/thumb.pt.jpg",
-    "zh": "theater/gen-001/thumb.zh.jpg",
-    "zht": "theater/gen-001/thumb.zht.jpg"
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.ko.jpg",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.en.jpg",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.es.jpg",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.pt.jpg",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.zh.jpg",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.zht.jpg"
    }
   }
  ]
