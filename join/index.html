@@ -78,7 +78,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
 <p id="note" class="note" hidden></p>
 <a id="open" class="btn" href="#" rel="noreferrer" hidden></a>
 <p id="openhint" class="small" hidden></p>
-<a id="play" class="btn" rel="noreferrer" href="https://play.google.com/store/apps/details?id=com.jeongdaehyun.malsseumgarden&amp;referrer=utm_source%3Dtogether%26utm_medium%3Dinvite">Google Play에서 받기</a>
+<a id="play" class="btn" rel="noreferrer" href="https://play.google.com/store/apps/details?id=com.jeongdaehyun.malsseumgarden&amp;referrer=utm_source%3Dtogether%26utm_medium%3Dinvite">앱 설치하기 · Google Play</a>
 <p id="hint" class="small" hidden></p>
 <noscript><p class="small" lang="en">Brookleaf is a Bible reading app for Android. Use the Google Play link above to get it.</p></noscript>
 </div>
@@ -91,86 +91,86 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
   var PKG = 'com.jeongdaehyun.malsseumgarden';
   var STORE_URL = 'https://play.google.com/store/apps/details?id=' + PKG;
   var REF_BASE = 'utm_source=together&utm_medium=invite';
-  /* 앱(index.html PLANS 표)과 같은 계획 id 목록 */
-  var PLAN_IDS = ['bible1y', 'nt90', 'gospels40', 'psapro60', 'bible1c', 'bible2c', 'cath1y'];
+  /* 앱의 TG_PLANS와 같은 목록(설계 4.1). cath1y는 앱이 받지 않아 넣지 않아요 */
+  var PLAN_IDS = ['bible1y', 'nt90', 'gospels40', 'psapro60', 'bible1c', 'bible2c'];
   var L = {
     ko: { app: '시냇가', tag: '성경 읽기 앱 · Android', doc: '시냇가 · 함께 읽기 초대',
       withG: function (g) { return '‘' + g + '’에서 함께 읽기에 초대했어요'; }, noG: '함께 성경 읽기에 초대받았어요',
       lp: '읽기 계획', ls: '시작하는 날',
       honest: '같은 계획을 같은 날 시작해요. 읽은 기록은 각자 휴대폰에만 남아요.',
-      open: '앱에서 열기 · 함께 읽기 시작', openhint: '버튼을 눌러도 아무 일이 없으면 아래 링크를 눌러 주세요.',
-      play: 'Google Play에서 받기', hint: '앱을 새로 설치했다면, 설치한 뒤 이 초대 링크를 다시 눌러 주세요.',
+      open: '앱에서 열기', openhint: '버튼을 눌러도 아무 일이 없으면 아래 링크를 눌러 주세요.',
+      play: '앱 설치하기 · Google Play', hint: '설치한 뒤 이 주소를 한 번 더 누르면 초대가 열려요.',
       nonAnd: '지금은 안드로이드 휴대폰에서 쓸 수 있어요.', desk: '안드로이드 휴대폰에서 이 초대 링크를 열어 주세요.',
       gTtl: '시냇가에서 함께 성경을 읽어요', gLead: '매일 조금씩 성경을 읽도록 도와주는 앱이에요. 같은 계획을 같은 날 함께 시작할 수 있어요.',
       bad: '초대 링크가 온전하지 않아 초대 내용을 보여 드리지 못했어요. 보내 주신 분께 링크를 다시 받아 보세요.',
       foot: '이 페이지는 쿠키나 추적 도구를 쓰지 않아요.',
-      plans: { bible1y: '성경 1년 통독', nt90: '신약 90일', gospels40: '사복음서 40일', psapro60: '시편·잠언 60일', bible1c: '하루 한 장', bible2c: '하루 두 장', cath1y: '가톨릭 성경 1년 통독' } },
+      plans: { bible1y: '성경 1년 통독', nt90: '신약 90일', gospels40: '사복음서 40일', psapro60: '시편·잠언 60일', bible1c: '하루 한 장', bible2c: '하루 두 장' } },
     en: { app: 'Brookleaf', tag: 'Bible reading app · Android', doc: 'Brookleaf · Read Together invitation',
       withG: function (g) { return '“' + g + '” invites you to read together'; }, noG: 'You’re invited to read the Bible together',
       lp: 'Reading plan', ls: 'Start date',
       honest: 'Everyone starts the same plan on the same day. Your reading record stays only on your own phone.',
-      open: 'Open in the app · Start reading together', openhint: 'If nothing happens when you tap the button, use the link below.',
-      play: 'Get it on Google Play', hint: 'If you just installed the app, tap this invitation link once more after installing.',
+      open: 'Open in the app', openhint: 'If nothing happens when you tap the button, use the link below.',
+      play: 'Install the app · Google Play', hint: 'After installing, tap this link once more to open the invitation.',
       nonAnd: 'For now, Brookleaf is available on Android phones.', desk: 'Please open this invitation link on your Android phone.',
       gTtl: 'Read the Bible together with Brookleaf', gLead: 'Brookleaf helps you read the Bible a little each day. You can start the same plan on the same day with others.',
       bad: 'This invitation link looks incomplete, so we couldn’t show the invitation. Please ask the sender for the link again.',
       foot: 'This page uses no cookies and no trackers.',
-      plans: { bible1y: 'Bible in a year', nt90: 'New Testament in 90 days', gospels40: 'The Gospels in 40 days', psapro60: 'Psalms & Proverbs in 60 days', bible1c: 'One chapter a day', bible2c: 'Two chapters a day', cath1y: 'Catholic Bible in a year' } },
+      plans: { bible1y: 'Bible in a year', nt90: 'New Testament in 90 days', gospels40: 'The Gospels in 40 days', psapro60: 'Psalms & Proverbs in 60 days', bible1c: 'One chapter a day', bible2c: 'Two chapters a day' } },
     ja: { app: 'Brookleaf', tag: '聖書を読むアプリ · Android', doc: 'Brookleaf · いっしょに読む招待',
       withG: function (g) { return '「' + g + '」から、いっしょに読む招待が届きました'; }, noG: 'いっしょに聖書を読む招待が届きました',
       lp: '読書プラン', ls: '始める日',
       honest: '同じプランを同じ日に始めます。読んだ記録は、それぞれのスマートフォンにだけ残ります。',
-      open: 'アプリで開く · いっしょに読み始める', openhint: 'ボタンを押しても何も起きないときは、下のリンクを押してください。',
-      play: 'Google Play で入手', hint: 'アプリを新しくインストールしたときは、インストールのあとにこの招待リンクをもう一度押してください。',
+      open: 'アプリで開く', openhint: 'ボタンを押しても何も起きないときは、下のリンクを押してください。',
+      play: 'アプリをインストール · Google Play', hint: 'インストールのあと、このリンクをもう一度押すと招待が開きます。',
       nonAnd: '今は Android のスマートフォンでお使いいただけます。', desk: 'Android のスマートフォンでこの招待リンクを開いてください。',
       gTtl: 'Brookleaf でいっしょに聖書を読みましょう', gLead: '毎日少しずつ聖書を読めるようにお手伝いするアプリです。同じプランを同じ日にいっしょに始められます。',
       bad: '招待リンクが途中で切れているようで、招待の内容を表示できませんでした。送ってくれた方にもう一度リンクをもらってください。',
       foot: 'このページはクッキーや追跡ツールを使いません。',
-      plans: { bible1y: '1年で聖書通読', nt90: '90日で新約聖書', gospels40: '40日で四福音書', psapro60: '60日で詩篇・箴言', bible1c: '1日1章', bible2c: '1日2章', cath1y: '1年でカトリック聖書通読' } },
+      plans: { bible1y: '1年で聖書通読', nt90: '90日で新約聖書', gospels40: '40日で四福音書', psapro60: '60日で詩篇・箴言', bible1c: '1日1章', bible2c: '1日2章' } },
     es: { app: 'Brookleaf', tag: 'App para leer la Biblia · Android', doc: 'Brookleaf · Invitación a leer en compañía',
       withG: function (g) { return '«' + g + '» te invita a leer en compañía'; }, noG: 'Te han invitado a leer la Biblia en compañía',
       lp: 'Plan de lectura', ls: 'Día de inicio',
       honest: 'Todos empiezan el mismo plan el mismo día. Tu registro de lectura se queda solo en tu teléfono.',
-      open: 'Abrir en la app · Empezar a leer en compañía', openhint: 'Si no pasa nada al tocar el botón, usa el enlace de abajo.',
-      play: 'Descargar en Google Play', hint: 'Si acabas de instalar la app, vuelve a tocar este enlace de invitación después de instalarla.',
+      open: 'Abrir en la app', openhint: 'Si no pasa nada al tocar el botón, usa el enlace de abajo.',
+      play: 'Instalar la app · Google Play', hint: 'Después de instalarla, toca este enlace una vez más y se abrirá la invitación.',
       nonAnd: 'Por ahora, Brookleaf está disponible en teléfonos Android.', desk: 'Abre este enlace de invitación en tu teléfono Android.',
       gTtl: 'Lee la Biblia en compañía con Brookleaf', gLead: 'Brookleaf te ayuda a leer la Biblia un poco cada día. Puedes empezar el mismo plan el mismo día con otras personas.',
       bad: 'El enlace de invitación parece incompleto y no pudimos mostrar la invitación. Pide el enlace otra vez a quien te lo envió.',
       foot: 'Esta página no usa cookies ni rastreadores.',
-      plans: { bible1y: 'La Biblia en un año', nt90: 'Nuevo Testamento en 90 días', gospels40: 'Los Evangelios en 40 días', psapro60: 'Salmos y Proverbios en 60 días', bible1c: 'Un capítulo al día', bible2c: 'Dos capítulos al día', cath1y: 'La Biblia católica en un año' } },
+      plans: { bible1y: 'La Biblia en un año', nt90: 'Nuevo Testamento en 90 días', gospels40: 'Los Evangelios en 40 días', psapro60: 'Salmos y Proverbios en 60 días', bible1c: 'Un capítulo al día', bible2c: 'Dos capítulos al día' } },
     pt: { app: 'Brookleaf', tag: 'App de leitura da Bíblia · Android', doc: 'Brookleaf · Convite para ler em conjunto',
       withG: function (g) { return '“' + g + '” convida você para ler em conjunto'; }, noG: 'Você recebeu um convite para ler a Bíblia em conjunto',
       lp: 'Plano de leitura', ls: 'Dia de início',
       honest: 'Todos começam o mesmo plano no mesmo dia. Seu registro de leitura fica só no seu celular.',
-      open: 'Abrir no app · Começar a ler em conjunto', openhint: 'Se nada acontecer ao tocar no botão, use o link abaixo.',
-      play: 'Baixar no Google Play', hint: 'Se você acabou de instalar o app, toque neste link de convite mais uma vez depois de instalar.',
+      open: 'Abrir no app', openhint: 'Se nada acontecer ao tocar no botão, use o link abaixo.',
+      play: 'Instalar o app · Google Play', hint: 'Depois de instalar, toque neste link mais uma vez para abrir o convite.',
       nonAnd: 'Por enquanto, o Brookleaf está disponível em celulares Android.', desk: 'Abra este link de convite no seu celular Android.',
       gTtl: 'Leia a Bíblia em conjunto com o Brookleaf', gLead: 'O Brookleaf ajuda você a ler a Bíblia um pouco a cada dia. Você pode começar o mesmo plano no mesmo dia com outras pessoas.',
       bad: 'O link de convite parece incompleto e não foi possível mostrar o convite. Peça o link de novo a quem enviou.',
       foot: 'Esta página não usa cookies nem rastreadores.',
-      plans: { bible1y: 'Bíblia em um ano', nt90: 'Novo Testamento em 90 dias', gospels40: 'Os Evangelhos em 40 dias', psapro60: 'Salmos e Provérbios em 60 dias', bible1c: 'Um capítulo por dia', bible2c: 'Dois capítulos por dia', cath1y: 'A Bíblia católica em um ano' } },
+      plans: { bible1y: 'Bíblia em um ano', nt90: 'Novo Testamento em 90 dias', gospels40: 'Os Evangelhos em 40 dias', psapro60: 'Salmos e Provérbios em 60 dias', bible1c: 'Um capítulo por dia', bible2c: 'Dois capítulos por dia' } },
     zh: { app: 'Brookleaf', tag: '读经应用 · Android', doc: 'Brookleaf · 一起读经邀请',
       withG: function (g) { return '“' + g + '”邀请你一起读经'; }, noG: '有人邀请你一起读圣经',
       lp: '读经计划', ls: '开始日期',
       honest: '大家在同一天开始同一个计划。读经记录只保存在各自的手机上。',
-      open: '在应用中打开 · 开始一起读', openhint: '如果点按钮后没有反应,请点下面的链接。',
-      play: '在 Google Play 获取', hint: '如果是刚安装应用,请在安装后再点一次这个邀请链接。',
+      open: '在应用中打开', openhint: '如果点按钮后没有反应,请点下面的链接。',
+      play: '安装应用 · Google Play', hint: '安装后再点一次这个链接,就会打开邀请。',
       nonAnd: '目前可以在 Android 手机上使用。', desk: '请在 Android 手机上打开这个邀请链接。',
       gTtl: '用 Brookleaf 一起读圣经', gLead: 'Brookleaf 帮助你每天读一点圣经。你可以和别人在同一天开始同一个计划。',
       bad: '邀请链接似乎不完整,无法显示邀请内容。请向发送的人再要一次链接。',
       foot: '本页面不使用 Cookie,也不使用跟踪工具。',
-      plans: { bible1y: '一年读完圣经', nt90: '90天读完新约', gospels40: '40天读完四福音', psapro60: '60天读完诗篇与箴言', bible1c: '每天一章', bible2c: '每天两章', cath1y: '一年读完天主教圣经' } },
+      plans: { bible1y: '一年读完圣经', nt90: '90天读完新约', gospels40: '40天读完四福音', psapro60: '60天读完诗篇与箴言', bible1c: '每天一章', bible2c: '每天两章' } },
     zht: { app: 'Brookleaf', tag: '讀經應用程式 · Android', doc: 'Brookleaf · 一起讀經邀請',
       withG: function (g) { return '「' + g + '」邀請你一起讀經'; }, noG: '有人邀請你一起讀聖經',
       lp: '讀經計畫', ls: '開始日期',
       honest: '大家在同一天開始同一個計畫。讀經紀錄只保存在各自的手機上。',
-      open: '在應用程式中開啟 · 開始一起讀', openhint: '如果按下按鈕後沒有反應,請按下面的連結。',
-      play: '在 Google Play 取得', hint: '如果是剛安裝應用程式,請在安裝後再按一次這個邀請連結。',
+      open: '在應用程式中開啟', openhint: '如果按下按鈕後沒有反應,請按下面的連結。',
+      play: '安裝應用程式 · Google Play', hint: '安裝後再按一次這個連結,就會開啟邀請。',
       nonAnd: '目前可以在 Android 手機上使用。', desk: '請在 Android 手機上開啟這個邀請連結。',
       gTtl: '用 Brookleaf 一起讀聖經', gLead: 'Brookleaf 幫助你每天讀一點聖經。你可以和別人在同一天開始同一個計畫。',
       bad: '邀請連結似乎不完整,無法顯示邀請內容。請向傳送的人再要一次連結。',
       foot: '本頁面不使用 Cookie,也不使用追蹤工具。',
-      plans: { bible1y: '一年讀完聖經', nt90: '90 天讀完新約', gospels40: '40 天讀完四福音', psapro60: '60 天讀完詩篇和箴言', bible1c: '每天一章', bible2c: '每天兩章', cath1y: '一年讀完天主教聖經' } }
+      plans: { bible1y: '一年讀完聖經', nt90: '90 天讀完新約', gospels40: '40 天讀完四福音', psapro60: '60 天讀完詩篇和箴言', bible1c: '每天一章', bible2c: '每天兩章' } }
   };
   var HTML_LANG = { ko: 'ko', en: 'en', ja: 'ja', es: 'es', pt: 'pt', zh: 'zh-Hans', zht: 'zh-Hant' };
   var DATE_LOC = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', es: 'es', pt: 'pt-BR', zh: 'zh-CN', zht: 'zh-TW' };
@@ -248,15 +248,15 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       if (isSpace(c)) { if (out.length && out[out.length - 1] !== 0x20) out.push(0x20); continue; }
       out.push(c);
     }
-    if (out.length > 24) out.length = 24;
     while (out.length && out[out.length - 1] === 0x20) out.pop();
+    if (out.length > 24) out.length = 24; /* 설계 4.1 순서: 지우기 → 공백 한 칸 → 앞뒤 공백 → 24자 */
     for (i = 0; i < out.length; i++) s += cpStr(out[i]);
     return s;
   }
   function parseJoin(j) { /* → { payload, plan, y, m, d, g } 또는 null */
     var m, y, mo, d, dt, g, ok = false, i;
     if (typeof j !== 'string' || j.length < 1 || j.length > 200) return null;
-    m = /^1\.([a-z0-9]{1,16})\.(\d{8})\.([A-Za-z0-9_-]{0,200})$/.exec(j);
+    m = /^1\.([a-z0-9]{1,16})\.(\d{8})(?:\.([A-Za-z0-9_-]{0,172}))?$/.exec(j); /* 설계 4.1: 끝 점이 잘린 3조각도 받아요 */
     if (!m) return null;
     for (i = 0; i < PLAN_IDS.length; i++) if (PLAN_IDS[i] === m[1]) ok = true;
     if (!ok) return null;
