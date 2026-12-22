@@ -11,10 +11,17 @@
 <meta name="description" content="같은 성경 읽기 계획을 같은 날 함께 시작해요. 읽은 기록은 각자 휴대폰에만 남아요.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="시냇가">
-<meta property="og:title" content="시냇가 · 함께 읽기 초대">
-<meta property="og:description" content="같은 성경 읽기 계획을 같은 날 함께 시작해요. 읽은 기록은 각자 휴대폰에만 남아요.">
-<meta property="og:image" content="https://pureongi-games.github.io/join/icon.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:title" content="시냇가 · 함께 성경 읽기 초대">
+<meta property="og:description" content="같은 계획을 같은 날 시작해요. 링크를 눌러 초대를 확인해 보세요.">
+<meta property="og:image" content="https://pureongi-games.github.io/join/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="함께 성경 읽기 초대 · 같은 계획을 같은 날 시작해요 · 시냇가">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="시냇가 · 함께 성경 읽기 초대">
+<meta name="twitter:description" content="같은 계획을 같은 날 시작해요. 링크를 눌러 초대를 확인해 보세요.">
+<meta name="twitter:image" content="https://pureongi-games.github.io/join/og.png">
 <link rel="icon" href="icon.png" type="image/png">
 <style>
 :root{color-scheme:light dark}
@@ -78,7 +85,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
 <p id="note" class="note" hidden></p>
 <a id="open" class="btn" href="#" rel="noreferrer" hidden></a>
 <p id="openhint" class="small" hidden></p>
-<a id="play" class="btn" rel="noreferrer" href="https://play.google.com/store/apps/details?id=com.jeongdaehyun.malsseumgarden&amp;referrer=utm_source%3Dtogether%26utm_medium%3Dinvite">앱 설치하기 · Google Play</a>
+<a id="play" class="btn" rel="noreferrer" href="https://play.google.com/store/apps/details?id=com.jeongdaehyun.malsseumgarden&amp;referrer=utm_source%3Dtogether%26utm_medium%3Dinvite%26utm_campaign%3Dnone">앱 설치하기 · Google Play</a>
 <p id="hint" class="small" hidden></p>
 <noscript><p class="small" lang="en">Brookleaf is a Bible reading app for Android. Use the Google Play link above to get it.</p></noscript>
 </div>
@@ -278,9 +285,10 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
     if (lang === 'ja' || lang === 'zh' || lang === 'zht') return p.y + '年' + p.m + '月' + p.d + '日';
     return p.y + '-' + (p.m < 10 ? '0' : '') + p.m + '-' + (p.d < 10 ? '0' : '') + p.d;
   }
-  function playUrl(payload) { return STORE_URL + '&referrer=' + encodeURIComponent(REF_BASE + (payload ? '&j=' + payload : '')); }
-  function intentUrl(payload) {
-    return 'intent://join?j=' + payload + '#Intent;scheme=sinaetga;package=' + PKG + ';S.browser_fallback_url=' + encodeURIComponent(playUrl(payload)) + ';end';
+  function playUrl(inv) { return STORE_URL + '&referrer=' + encodeURIComponent(REF_BASE + '&utm_campaign=' + (inv ? inv.plan + '&j=' + inv.payload : 'none')); }
+  function intentUrl(inv) {
+    var payload = inv.payload;
+    return 'intent://join?j=' + payload + '#Intent;scheme=sinaetga;package=' + PKG + ';S.browser_fallback_url=' + encodeURIComponent(playUrl(inv)) + ';end';
   }
   function el(id) { return document.getElementById(id); }
   function setText(id, s) { var e = el(id); if (e) e.textContent = s; return e; }
@@ -300,7 +308,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
     setText('app', T.app); setText('tag', T.tag); setText('foot', T.foot);
     setText('lp', T.lp); setText('ls', T.ls);
     play.textContent = T.play;
-    play.href = playUrl(inv ? inv.payload : '');
+    play.href = playUrl(inv);
 
     if (inv) {
       setText('ttl', inv.g ? T.withG(inv.g) : T.noG);
@@ -309,7 +317,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       setText('honest', T.honest); show('honest', true);
       if (isAndroid) {
         var open = el('open');
-        open.textContent = T.open; open.href = intentUrl(inv.payload); open.hidden = false;
+        open.textContent = T.open; open.href = intentUrl(inv); open.hidden = false;
         setText('openhint', T.openhint); show('openhint', true);
         play.className = 'lnk';
         setText('hint', T.hint); show('hint', true);

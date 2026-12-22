@@ -8,3 +8,4 @@
 - 서버·쿠키·추적 도구·외부 스크립트가 없어요. 읽은 기록은 각자 휴대폰에만 남아요.
 - 계획 id 목록(`PLAN_IDS`)과 계획 이름은 앱 `index.html` 의 `PLANS`·`planNames` 와 같게 맞춰 주세요.
 - `icon.png`(한국어)·`icon-en.png`(그 밖의 언어)는 시냇가 앱 아이콘이에요.
+- `og.png`(1200×630)은 메신저 링크 미리보기 그림이에요. 설치 참조 값은 `utm_source=together&utm_medium=invite&utm_campaign=<계획 id>&j=<초대 값>` (초대 값이 없으면 `utm_campaign=none`) 이에요.
