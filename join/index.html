@@ -105,11 +105,12 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       withG: function (g) { return '‘' + g + '’에서 함께 읽기에 초대했어요'; }, noG: '함께 성경 읽기에 초대받았어요',
       lp: '읽기 계획', ls: '시작하는 날',
       honest: '같은 계획을 같은 날 시작해요. 읽은 기록은 각자 휴대폰에만 남아요.',
-      open: '앱에서 열기', openhint: '버튼을 눌러도 아무 일이 없으면 아래 링크를 눌러 주세요.',
+      open: '앱에서 열기', openhint: '버튼을 눌러도 아무 일이 없으면 아래 주소를 눌러 주세요.',
       play: '앱 설치하기 · Google Play', hint: '설치한 뒤 이 주소를 한 번 더 누르면 초대가 열려요.',
-      nonAnd: '지금은 안드로이드 휴대폰에서 쓸 수 있어요.', desk: '안드로이드 휴대폰에서 이 초대 링크를 열어 주세요.',
+      nonAnd: '지금은 안드로이드 휴대폰에서 쓸 수 있어요.', desk: '안드로이드 휴대폰에서 이 초대 주소를 열어 주세요.',
       gTtl: '시냇가에서 함께 성경을 읽어요', gLead: '매일 조금씩 성경을 읽도록 도와주는 앱이에요. 같은 계획을 같은 날 함께 시작할 수 있어요.',
-      bad: '초대 링크가 온전하지 않아 초대 내용을 보여 드리지 못했어요. 보내 주신 분께 링크를 다시 받아 보세요.',
+      bad: '초대 주소가 온전하지 않아 초대 내용을 보여 드리지 못했어요. 보내 주신 분께 주소를 다시 받아 보세요.',
+      old: '이 초대는 시작한 지 30일이 넘어 이제 받을 수 없어요. 앱의 읽기 계획에서 같은 계획을 직접 시작할 수 있어요.',
       foot: '이 페이지는 쿠키나 추적 도구를 쓰지 않아요.',
       plans: { bible1y: '성경 1년 통독', nt90: '신약 90일', gospels40: '사복음서 40일', psapro60: '시편·잠언 60일', bible1c: '하루 한 장', bible2c: '하루 두 장' } },
     en: { app: 'Brookleaf', tag: 'Bible reading app · Android', doc: 'Brookleaf · Read Together invitation',
@@ -121,6 +122,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       nonAnd: 'For now, Brookleaf is available on Android phones.', desk: 'Please open this invitation link on your Android phone.',
       gTtl: 'Read the Bible together with Brookleaf', gLead: 'Brookleaf helps you read the Bible a little each day. You can start the same plan on the same day with others.',
       bad: 'This invitation link looks incomplete, so we couldn’t show the invitation. Please ask the sender for the link again.',
+      old: 'This invitation started more than 30 days ago, so it can no longer be accepted. You can start the same plan yourself from the reading plans in the app.',
       foot: 'This page uses no cookies and no trackers.',
       plans: { bible1y: 'Bible in a year', nt90: 'New Testament in 90 days', gospels40: 'The Gospels in 40 days', psapro60: 'Psalms & Proverbs in 60 days', bible1c: 'One chapter a day', bible2c: 'Two chapters a day' } },
     ja: { app: 'Brookleaf', tag: '聖書を読むアプリ · Android', doc: 'Brookleaf · いっしょに読む招待',
@@ -132,51 +134,56 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       nonAnd: '今は Android のスマートフォンでお使いいただけます。', desk: 'Android のスマートフォンでこの招待リンクを開いてください。',
       gTtl: 'Brookleaf でいっしょに聖書を読みましょう', gLead: '毎日少しずつ聖書を読めるようにお手伝いするアプリです。同じプランを同じ日にいっしょに始められます。',
       bad: '招待リンクが途中で切れているようで、招待の内容を表示できませんでした。送ってくれた方にもう一度リンクをもらってください。',
+      old: 'この招待は開始から30日を過ぎたため、もう受け取れません。アプリの読書プランから、同じプランを自分で始められます。',
       foot: 'このページはクッキーや追跡ツールを使いません。',
       plans: { bible1y: '1年で聖書通読', nt90: '90日で新約聖書', gospels40: '40日で四福音書', psapro60: '60日で詩篇・箴言', bible1c: '1日1章', bible2c: '1日2章' } },
-    es: { app: 'Brookleaf', tag: 'App para leer la Biblia · Android', doc: 'Brookleaf · Invitación a leer en compañía',
-      withG: function (g) { return '«' + g + '» te invita a leer en compañía'; }, noG: 'Te han invitado a leer la Biblia en compañía',
+    es: { app: 'Brookleaf', tag: 'App para leer la Biblia · Android', doc: 'Brookleaf · Invitación a leer juntos',
+      withG: function (g) { return '«' + g + '» te invita a leer juntos'; }, noG: 'Te han invitado a leer la Biblia juntos',
       lp: 'Plan de lectura', ls: 'Día de inicio',
       honest: 'Todos empiezan el mismo plan el mismo día. Tu registro de lectura se queda solo en tu teléfono.',
       open: 'Abrir en la app', openhint: 'Si no pasa nada al tocar el botón, usa el enlace de abajo.',
       play: 'Instalar la app · Google Play', hint: 'Después de instalarla, toca este enlace una vez más y se abrirá la invitación.',
       nonAnd: 'Por ahora, Brookleaf está disponible en teléfonos Android.', desk: 'Abre este enlace de invitación en tu teléfono Android.',
-      gTtl: 'Lee la Biblia en compañía con Brookleaf', gLead: 'Brookleaf te ayuda a leer la Biblia un poco cada día. Puedes empezar el mismo plan el mismo día con otras personas.',
+      gTtl: 'Lean la Biblia juntos con Brookleaf', gLead: 'Brookleaf te ayuda a leer la Biblia un poco cada día. Puedes empezar el mismo plan el mismo día con otras personas.',
       bad: 'El enlace de invitación parece incompleto y no pudimos mostrar la invitación. Pide el enlace otra vez a quien te lo envió.',
+      old: 'Esta invitación empezó hace más de 30 días y ya no se puede aceptar. Puedes empezar el mismo plan por tu cuenta en los planes de lectura de la app.',
       foot: 'Esta página no usa cookies ni rastreadores.',
       plans: { bible1y: 'La Biblia en un año', nt90: 'Nuevo Testamento en 90 días', gospels40: 'Los Evangelios en 40 días', psapro60: 'Salmos y Proverbios en 60 días', bible1c: 'Un capítulo al día', bible2c: 'Dos capítulos al día' } },
-    pt: { app: 'Brookleaf', tag: 'App de leitura da Bíblia · Android', doc: 'Brookleaf · Convite para ler em conjunto',
-      withG: function (g) { return '“' + g + '” convida você para ler em conjunto'; }, noG: 'Você recebeu um convite para ler a Bíblia em conjunto',
+    pt: { app: 'Brookleaf', tag: 'App de leitura da Bíblia · Android', doc: 'Brookleaf · Convite para ler juntos',
+      withG: function (g) { return '“' + g + '” convida você para ler juntos'; }, noG: 'Você recebeu um convite para ler a Bíblia juntos',
       lp: 'Plano de leitura', ls: 'Dia de início',
       honest: 'Todos começam o mesmo plano no mesmo dia. Seu registro de leitura fica só no seu celular.',
       open: 'Abrir no app', openhint: 'Se nada acontecer ao tocar no botão, use o link abaixo.',
       play: 'Instalar o app · Google Play', hint: 'Depois de instalar, toque neste link mais uma vez para abrir o convite.',
       nonAnd: 'Por enquanto, o Brookleaf está disponível em celulares Android.', desk: 'Abra este link de convite no seu celular Android.',
-      gTtl: 'Leia a Bíblia em conjunto com o Brookleaf', gLead: 'O Brookleaf ajuda você a ler a Bíblia um pouco a cada dia. Você pode começar o mesmo plano no mesmo dia com outras pessoas.',
+      gTtl: 'Leiam a Bíblia juntos com o Brookleaf', gLead: 'O Brookleaf ajuda você a ler a Bíblia um pouco a cada dia. Você pode começar o mesmo plano no mesmo dia com outras pessoas.',
       bad: 'O link de convite parece incompleto e não foi possível mostrar o convite. Peça o link de novo a quem enviou.',
+      old: 'Este convite começou há mais de 30 dias e não pode mais ser aceito. Você pode começar o mesmo plano por conta própria nos planos de leitura do app.',
       foot: 'Esta página não usa cookies nem rastreadores.',
       plans: { bible1y: 'Bíblia em um ano', nt90: 'Novo Testamento em 90 dias', gospels40: 'Os Evangelhos em 40 dias', psapro60: 'Salmos e Provérbios em 60 dias', bible1c: 'Um capítulo por dia', bible2c: 'Dois capítulos por dia' } },
     zh: { app: 'Brookleaf', tag: '读经应用 · Android', doc: 'Brookleaf · 一起读经邀请',
       withG: function (g) { return '“' + g + '”邀请你一起读经'; }, noG: '有人邀请你一起读圣经',
       lp: '读经计划', ls: '开始日期',
       honest: '大家在同一天开始同一个计划。读经记录只保存在各自的手机上。',
-      open: '在应用中打开', openhint: '如果点按钮后没有反应,请点下面的链接。',
-      play: '安装应用 · Google Play', hint: '安装后再点一次这个链接,就会打开邀请。',
+      open: '在应用中打开', openhint: '如果点按钮后没有反应，请点下面的链接。',
+      play: '安装应用 · Google Play', hint: '安装后再点一次这个链接，就会打开邀请。',
       nonAnd: '目前可以在 Android 手机上使用。', desk: '请在 Android 手机上打开这个邀请链接。',
       gTtl: '用 Brookleaf 一起读圣经', gLead: 'Brookleaf 帮助你每天读一点圣经。你可以和别人在同一天开始同一个计划。',
-      bad: '邀请链接似乎不完整,无法显示邀请内容。请向发送的人再要一次链接。',
-      foot: '本页面不使用 Cookie,也不使用跟踪工具。',
+      bad: '邀请链接似乎不完整，无法显示邀请内容。请向发送的人再要一次链接。',
+      old: '这个邀请开始已超过30天，现在无法接受。你可以在应用的读经计划中自己开始同一个计划。',
+      foot: '本页面不使用 Cookie，也不使用跟踪工具。',
       plans: { bible1y: '一年读完圣经', nt90: '90天读完新约', gospels40: '40天读完四福音', psapro60: '60天读完诗篇与箴言', bible1c: '每天一章', bible2c: '每天两章' } },
     zht: { app: 'Brookleaf', tag: '讀經應用程式 · Android', doc: 'Brookleaf · 一起讀經邀請',
       withG: function (g) { return '「' + g + '」邀請你一起讀經'; }, noG: '有人邀請你一起讀聖經',
       lp: '讀經計畫', ls: '開始日期',
       honest: '大家在同一天開始同一個計畫。讀經紀錄只保存在各自的手機上。',
-      open: '在應用程式中開啟', openhint: '如果按下按鈕後沒有反應,請按下面的連結。',
-      play: '安裝應用程式 · Google Play', hint: '安裝後再按一次這個連結,就會開啟邀請。',
+      open: '在應用程式中開啟', openhint: '如果按下按鈕後沒有反應，請按下面的連結。',
+      play: '安裝應用程式 · Google Play', hint: '安裝後再按一次這個連結，就會開啟邀請。',
       nonAnd: '目前可以在 Android 手機上使用。', desk: '請在 Android 手機上開啟這個邀請連結。',
       gTtl: '用 Brookleaf 一起讀聖經', gLead: 'Brookleaf 幫助你每天讀一點聖經。你可以和別人在同一天開始同一個計畫。',
-      bad: '邀請連結似乎不完整,無法顯示邀請內容。請向傳送的人再要一次連結。',
-      foot: '本頁面不使用 Cookie,也不使用追蹤工具。',
+      bad: '邀請連結似乎不完整，無法顯示邀請內容。請向傳送的人再要一次連結。',
+      old: '這個邀請開始已超過30天，現在無法接受。你可以在應用程式的讀經計畫中自己開始同一個計畫。',
+      foot: '本頁面不使用 Cookie，也不使用追蹤工具。',
       plans: { bible1y: '一年讀完聖經', nt90: '90 天讀完新約', gospels40: '40 天讀完四福音', psapro60: '60 天讀完詩篇和箴言', bible1c: '每天一章', bible2c: '每天兩章' } }
   };
   var HTML_LANG = { ko: 'ko', en: 'en', ja: 'ja', es: 'es', pt: 'pt', zh: 'zh-Hans', zht: 'zh-Hant' };
@@ -240,23 +247,33 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
   function badCp(c) { /* 제어 문자 · 방향 바꿈 · 폭 없는 문자 · 줄 구분 */
     return c < 0x20 || (c >= 0x7F && c <= 0x9F) || c === 0xAD || c === 0x61C || c === 0x180E ||
       (c >= 0x200B && c <= 0x200F) || (c >= 0x2028 && c <= 0x202E) || (c >= 0x2060 && c <= 0x206F) ||
-      c === 0xFEFF || (c >= 0xFFF9 && c <= 0xFFFF) || (c >= 0xE0000 && c <= 0xE0FFF) || (c >= 0xFDD0 && c <= 0xFDEF);
+      c === 0xFEFF || (c >= 0xFFF9 && c <= 0xFFFF) || (c >= 0xE0000 && c <= 0xE0FFF) || (c >= 0xFDD0 && c <= 0xFDEF) ||
+      c === 0x34F || c === 0x115F || c === 0x1160 || c === 0x17B4 || c === 0x17B5 || c === 0x2800 || c === 0x3164 || c === 0xFFA0 || (c >= 0xFE00 && c <= 0xFE0F); /* 빈칸처럼 보이는 글자 · 모양 고르기 문자 */
   }
+  /* 이름은 꼬리표예요 (앱의 tgClean 과 같은 규칙): 따옴표는 빼고(영문 낱말 속 아포스트로피만 남김), 주소처럼 읽히는 점은 빈칸으로, '://' 이 든 이름은 버리고, 결합 부호는 글자마다 2개까지 */
+  function quoteCp(c) { return c === 0x22 || c === 0x27 || c === 0x60 || c === 0xAB || c === 0xBB || (c >= 0x2018 && c <= 0x201F) || c === 0x2039 || c === 0x203A || (c >= 0x300C && c <= 0x300F) || c === 0xFF02 || c === 0xFF07 || c === 0xFF62 || c === 0xFF63; }
+  function markCp(c) { return (c >= 0x300 && c <= 0x36F) || (c >= 0x483 && c <= 0x489) || (c >= 0x1AB0 && c <= 0x1AFF) || (c >= 0x1DC0 && c <= 0x1DFF) || (c >= 0x20D0 && c <= 0x20FF) || (c >= 0xFE20 && c <= 0xFE2F); }
+  function latinCp(c) { return (c >= 0x41 && c <= 0x5A) || (c >= 0x61 && c <= 0x7A) || (c >= 0xC0 && c <= 0x24F && c !== 0xD7 && c !== 0xF7); }
+  function dotCp(c) { return c === 0x2E || c === 0x3002 || c === 0xFF0E || c === 0xFF61; }
   function isSpace(c) { return c === 0x20 || c === 0xA0 || c === 0x1680 || (c >= 0x2000 && c <= 0x200A) || c === 0x202F || c === 0x205F || c === 0x3000; }
   function cpStr(c) { return c < 0x10000 ? String.fromCharCode(c) : String.fromCharCode(0xD800 + ((c - 0x10000) >> 10), 0xDC00 + ((c - 0x10000) & 0x3FF)); }
   function groupName(b64) { /* '' = 모임 이름 없음, null = 잘못된 값 */
-    var bytes, cps, out = [], i, c, s = '';
+    var bytes, cps, a = [], b = [], out = [], sp = false, marks = 0, i, c, p, n, s = '';
     if (!b64) return '';
     bytes = b64urlBytes(b64); if (!bytes) return null;
     cps = utf8CodePoints(bytes); if (!cps) return null;
-    for (i = 0; i < cps.length; i++) {
-      c = cps[i];
-      if (badCp(c)) continue;
-      if (isSpace(c)) { if (out.length && out[out.length - 1] !== 0x20) out.push(0x20); continue; }
-      out.push(c);
+    for (i = 0; i < cps.length; i++) { c = cps[i]; if (badCp(c)) continue; if (isSpace(c)) { sp = a.length > 0; continue; } if (sp) { a.push(0x20); sp = false; } a.push(c); }
+    for (i = 0; i < a.length; i++) { c = a[i]; if (quoteCp(c) && !((c === 0x27 || c === 0x2019) && i > 0 && i + 1 < a.length && latinCp(a[i - 1]) && latinCp(a[i + 1]))) continue; b.push(c); }
+    for (i = 0; i < b.length; i++) {
+      c = b[i]; p = i > 0 ? b[i - 1] : 0x20; n = i + 1 < b.length ? b[i + 1] : 0x20;
+      if (dotCp(c) && (p >= 0x80 || p === 0x2D || (p >= 0x30 && p <= 0x39) || latinCp(p)) && !dotCp(p) && (n >= 0x80 || latinCp(n)) && !dotCp(n)) c = 0x20;
+      if (markCp(c)) { if (out.length && out[out.length - 1] !== 0x20 && marks < 2) { out.push(c); marks++; } continue; }
+      if (c === 0x20 && (!out.length || out[out.length - 1] === 0x20)) continue;
+      marks = 0; out.push(c);
     }
+    for (i = 0; i + 2 < out.length; i++) if (out[i] === 0x3A && out[i + 1] === 0x2F && out[i + 2] === 0x2F) return '';
+    if (out.length > 24) out.length = 24; /* 설계 4.1 순서: 지우기 → 공백 한 칸 → 따옴표·점·결합 부호 → 24자 → 끝 공백 */
     while (out.length && out[out.length - 1] === 0x20) out.pop();
-    if (out.length > 24) out.length = 24; /* 설계 4.1 순서: 지우기 → 공백 한 칸 → 앞뒤 공백 → 24자 */
     for (i = 0; i < out.length; i++) s += cpStr(out[i]);
     return s;
   }
@@ -273,8 +290,10 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
     if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
     g = groupName(m[3]);
     if (g === null) return null;
-    return { payload: j, plan: m[1], y: y, m: mo, d: d, g: g };
+    return { payload: j, plan: m[1], y: y, m: mo, d: d, g: g, off: dayOff(y, mo, d) };
   }
+  /* 오늘(보는 사람의 달력)부터 시작일까지 며칠. 앱은 -30 ~ +120일만 받아요. 여기서는 하루씩 넓게(-31 ~ +121) 봐요 — 시간대·시계가 달라도 앱이 받을 초대를 이 페이지가 막지 않게 */
+  function dayOff(y, mo, d) { var n = new Date(); return Math.round((Date.UTC(y, mo - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 86400000); }
   function dateText(lang, p) {
     var dt = new Date(Date.UTC(p.y, p.m - 1, p.d)), s = '';
     try {
@@ -299,7 +318,8 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
     var ua = String(navigator.userAgent || '');
     var isAndroid = /Android/i.test(ua);
     var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
-    var raw = rawJoin(), inv = raw === null ? null : parseJoin(raw);
+    var raw = rawJoin(), inv = raw === null ? null : parseJoin(raw), late = false;
+    if (inv && !(inv.off >= -31 && inv.off <= 121)) { late = inv.off < -31; inv = null; } /* 앱이 받지 않을 초대는 살아 있는 초대처럼 보여 주지 않아요 (설치 주소에도 j 를 싣지 않아요) */
     var play = el('play');
 
     document.documentElement.lang = HTML_LANG[lang];
@@ -324,7 +344,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       }
     } else {
       setText('ttl', T.gTtl); setText('lead', T.gLead);
-      if (raw !== null) { setText('bad', T.bad); show('bad', true); }
+      if (raw !== null) { setText('bad', late ? T.old : T.bad); show('bad', true); }
     }
     if (!isAndroid) {
       setText('note', T.nonAnd + (isIOS || !inv ? '' : ' ' + T.desk)); show('note', true);
