@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18T15:20:22Z",
+ "updated": "2026-12-24T16:39:08Z",
  "unlockAds": 2,
  "episodes": [
   {
@@ -58,6 +58,59 @@
     "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.pt.jpg",
     "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.zh.jpg",
     "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.zht.jpg"
+   }
+  },
+  {
+   "id": "luk-005",
+   "order": 259,
+   "testament": "NT",
+   "series": "luke",
+   "free": true,
+   "title": {
+    "ko": "구유에 누인 아기",
+    "en": "The Baby in the Manger",
+    "es": "El niño en el pesebre",
+    "pt": "O menino na manjedoura",
+    "zh": "马槽里的婴孩",
+    "zht": "馬槽裏的嬰孩"
+   },
+   "passages": [
+    {
+     "book": "luk",
+     "from": [
+      2,
+      1
+     ],
+     "to": [
+      2,
+      20
+     ]
+    }
+   ],
+   "duration": 171,
+   "thumb": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/thumb.jpg",
+   "video": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/ko.mp4",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/en.mp4",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/es.mp4",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/pt.mp4",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/zh.mp4",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/zht.mp4"
+   },
+   "youtube": {
+    "ko": null,
+    "en": null
+   },
+   "publishedAt": "2026-12-24T22:00:00Z",
+   "openAt": "2026-12-24T22:00:00Z",
+   "state": "published",
+   "thumbs": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/thumb.ko.jpg",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/thumb.en.jpg",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/thumb.es.jpg",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/thumb.pt.jpg",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/thumb.zh.jpg",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-005/e1e391f88e/thumb.zht.jpg"
    }
   }
  ]
