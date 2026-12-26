@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24T16:39:08Z",
+ "updated": "2026-12-26T12:02:36Z",
  "unlockAds": 2,
  "episodes": [
   {
@@ -58,6 +58,63 @@
     "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.pt.jpg",
     "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.zh.jpg",
     "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.zht.jpg"
+   }
+  },
+  {
+   "id": "luk-002",
+   "order": 256,
+   "testament": "NT",
+   "series": "luke",
+   "free": false,
+   "title": {
+    "ko": "마리아에게 온 소식",
+    "en": "The Message to Mary",
+    "es": "El anuncio a María",
+    "pt": "O anúncio a Maria",
+    "zh": "马利亚得喜信",
+    "zht": "馬利亞得喜信"
+   },
+   "passages": [
+    {
+     "book": "luk",
+     "from": [
+      1,
+      26
+     ],
+     "to": [
+      1,
+      38
+     ],
+     "focus": [
+      1,
+      30
+     ]
+    }
+   ],
+   "duration": 162,
+   "thumb": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.jpg",
+   "video": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/ko.mp4",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/en.mp4",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/es.mp4",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/pt.mp4",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/zh.mp4",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/zht.mp4"
+   },
+   "youtube": {
+    "ko": null,
+    "en": null
+   },
+   "publishedAt": "2026-12-29T10:00:00Z",
+   "openAt": "2027-01-05T10:00:00Z",
+   "state": "published",
+   "thumbs": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.ko.jpg",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.en.jpg",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.es.jpg",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.pt.jpg",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.zh.jpg",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.zht.jpg"
    }
   },
   {
