@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-27T01:07:08Z",
+ "updated": "2026-12-27T04:01:56Z",
  "unlockAds": 2,
  "episodes": [
   {
@@ -58,6 +58,63 @@
     "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.pt.jpg",
     "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.zh.jpg",
     "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-001/6749d8f660/thumb.zht.jpg"
+   }
+  },
+  {
+   "id": "gen-002",
+   "order": 2,
+   "testament": "OT",
+   "series": "genesis",
+   "free": false,
+   "title": {
+    "ko": "에덴동산",
+    "en": "The Garden of Eden",
+    "es": "El huerto de Edén",
+    "pt": "O jardim de Éden",
+    "zh": "伊甸园",
+    "zht": "伊甸園"
+   },
+   "passages": [
+    {
+     "book": "gen",
+     "from": [
+      2,
+      4
+     ],
+     "to": [
+      2,
+      25
+     ],
+     "focus": [
+      2,
+      8
+     ]
+    }
+   ],
+   "duration": 174,
+   "thumb": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/thumb.jpg",
+   "video": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/ko.mp4",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/en.mp4",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/es.mp4",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/pt.mp4",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/zh.mp4",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/zht.mp4"
+   },
+   "youtube": {
+    "ko": null,
+    "en": null
+   },
+   "publishedAt": "2027-01-05T10:00:00Z",
+   "openAt": "2027-01-12T10:00:00Z",
+   "state": "published",
+   "thumbs": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/thumb.ko.jpg",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/thumb.en.jpg",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/thumb.es.jpg",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/thumb.pt.jpg",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/thumb.zh.jpg",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/903137b577/thumb.zht.jpg"
    }
   },
   {
