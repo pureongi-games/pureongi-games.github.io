@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-26T12:02:36Z",
+ "updated": "2026-12-27T01:07:08Z",
  "unlockAds": 2,
  "episodes": [
   {
@@ -92,14 +92,14 @@
     }
    ],
    "duration": 162,
-   "thumb": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.jpg",
+   "thumb": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/thumb.jpg",
    "video": {
-    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/ko.mp4",
-    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/en.mp4",
-    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/es.mp4",
-    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/pt.mp4",
-    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/zh.mp4",
-    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/zht.mp4"
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/ko.mp4",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/en.mp4",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/es.mp4",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/pt.mp4",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/zh.mp4",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/zht.mp4"
    },
    "youtube": {
     "ko": null,
@@ -109,12 +109,12 @@
    "openAt": "2027-01-05T10:00:00Z",
    "state": "published",
    "thumbs": {
-    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.ko.jpg",
-    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.en.jpg",
-    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.es.jpg",
-    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.pt.jpg",
-    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.zh.jpg",
-    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/26ad31fa9b/thumb.zht.jpg"
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/thumb.ko.jpg",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/thumb.en.jpg",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/thumb.es.jpg",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/thumb.pt.jpg",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/thumb.zh.jpg",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/luk-002/4472e8e297/thumb.zht.jpg"
    }
   },
   {
