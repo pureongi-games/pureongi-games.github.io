@@ -99,7 +99,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
   var STORE_URL = 'https://play.google.com/store/apps/details?id=' + PKG;
   var REF_BASE = 'utm_source=together&utm_medium=invite';
   /* 앱의 TG_PLANS와 같은 목록(설계 4.1). cath1y는 앱이 받지 않아 넣지 않아요 */
-  var PLAN_IDS = ['bible1y', 'nt90', 'gospels40', 'psapro60', 'bible1c', 'bible2c'];
+  var PLAN_IDS = ['bible1y', 'nt90', 'gospels40', 'psapro60', 'bible1c', 'bible2c', 'mcheyne', 'mcheyned']; /* mcheyned = 맥체인을 달력 날짜대로 (버전 31부터) */
   var L = {
     ko: { app: '시냇가', tag: '성경 읽기 앱 · Android', doc: '시냇가 · 함께 읽기 초대',
       withG: function (g) { return '‘' + g + '’에서 함께 읽기에 초대했어요'; }, noG: '함께 성경 읽기에 초대받았어요',
@@ -112,7 +112,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       bad: '초대 주소가 온전하지 않아 초대 내용을 보여 드리지 못했어요. 보내 주신 분께 주소를 다시 받아 보세요.',
       old: '이 초대는 시작한 지 30일이 넘어 이제 받을 수 없어요. 앱의 읽기 계획에서 같은 계획을 직접 시작할 수 있어요.',
       foot: '이 페이지는 쿠키나 추적 도구를 쓰지 않아요.',
-      plans: { bible1y: '성경 1년 통독', nt90: '신약 90일', gospels40: '사복음서 40일', psapro60: '시편·잠언 60일', bible1c: '하루 한 장', bible2c: '하루 두 장' } },
+      plans: { bible1y: '성경 1년 통독', nt90: '신약 90일', gospels40: '사복음서 40일', psapro60: '시편·잠언 60일', bible1c: '하루 한 장', bible2c: '하루 두 장', mcheyne: '맥체인 1년 성경읽기', mcheyned: '맥체인 1년 성경읽기' } },
     en: { app: 'Brookleaf', tag: 'Bible reading app · Android', doc: 'Brookleaf · Read Together invitation',
       withG: function (g) { return '“' + g + '” invites you to read together'; }, noG: 'You’re invited to read the Bible together',
       lp: 'Reading plan', ls: 'Start date',
@@ -124,7 +124,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       bad: 'This invitation link looks incomplete, so we couldn’t show the invitation. Please ask the sender for the link again.',
       old: 'This invitation started more than 30 days ago, so it can no longer be accepted. You can start the same plan yourself from the reading plans in the app.',
       foot: 'This page uses no cookies and no trackers.',
-      plans: { bible1y: 'Bible in a year', nt90: 'New Testament in 90 days', gospels40: 'The Gospels in 40 days', psapro60: 'Psalms & Proverbs in 60 days', bible1c: 'One chapter a day', bible2c: 'Two chapters a day' } },
+      plans: { bible1y: 'Bible in a year', nt90: 'New Testament in 90 days', gospels40: 'The Gospels in 40 days', psapro60: 'Psalms & Proverbs in 60 days', bible1c: 'One chapter a day', bible2c: 'Two chapters a day', mcheyne: 'M’Cheyne one-year Bible plan', mcheyned: 'M’Cheyne one-year Bible plan' } },
     ja: { app: 'Brookleaf', tag: '聖書を読むアプリ · Android', doc: 'Brookleaf · いっしょに読む招待',
       withG: function (g) { return '「' + g + '」から、いっしょに読む招待が届きました'; }, noG: 'いっしょに聖書を読む招待が届きました',
       lp: '読書プラン', ls: '始める日',
@@ -136,7 +136,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       bad: '招待リンクが途中で切れているようで、招待の内容を表示できませんでした。送ってくれた方にもう一度リンクをもらってください。',
       old: 'この招待は開始から30日を過ぎたため、もう受け取れません。アプリの読書プランから、同じプランを自分で始められます。',
       foot: 'このページはクッキーや追跡ツールを使いません。',
-      plans: { bible1y: '1年で聖書通読', nt90: '90日で新約聖書', gospels40: '40日で四福音書', psapro60: '60日で詩篇・箴言', bible1c: '1日1章', bible2c: '1日2章' } },
+      plans: { bible1y: '1年で聖書通読', nt90: '90日で新約聖書', gospels40: '40日で四福音書', psapro60: '60日で詩篇・箴言', bible1c: '1日1章', bible2c: '1日2章', mcheyne: 'マクチェーン式1年聖書通読', mcheyned: 'マクチェーン式1年聖書通読' } },
     es: { app: 'Brookleaf', tag: 'App para leer la Biblia · Android', doc: 'Brookleaf · Invitación a leer juntos',
       withG: function (g) { return '«' + g + '» te invita a leer juntos'; }, noG: 'Te han invitado a leer la Biblia juntos',
       lp: 'Plan de lectura', ls: 'Día de inicio',
@@ -148,7 +148,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       bad: 'El enlace de invitación parece incompleto y no pudimos mostrar la invitación. Pide el enlace otra vez a quien te lo envió.',
       old: 'Esta invitación empezó hace más de 30 días y ya no se puede aceptar. Puedes empezar el mismo plan por tu cuenta en los planes de lectura de la app.',
       foot: 'Esta página no usa cookies ni rastreadores.',
-      plans: { bible1y: 'La Biblia en un año', nt90: 'Nuevo Testamento en 90 días', gospels40: 'Los Evangelios en 40 días', psapro60: 'Salmos y Proverbios en 60 días', bible1c: 'Un capítulo al día', bible2c: 'Dos capítulos al día' } },
+      plans: { bible1y: 'La Biblia en un año', nt90: 'Nuevo Testamento en 90 días', gospels40: 'Los Evangelios en 40 días', psapro60: 'Salmos y Proverbios en 60 días', bible1c: 'Un capítulo al día', bible2c: 'Dos capítulos al día', mcheyne: 'Plan M’Cheyne: la Biblia en un año', mcheyned: 'Plan M’Cheyne: la Biblia en un año' } },
     pt: { app: 'Brookleaf', tag: 'App de leitura da Bíblia · Android', doc: 'Brookleaf · Convite para ler juntos',
       withG: function (g) { return '“' + g + '” convida você para ler juntos'; }, noG: 'Você recebeu um convite para ler a Bíblia juntos',
       lp: 'Plano de leitura', ls: 'Dia de início',
@@ -160,7 +160,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       bad: 'O link de convite parece incompleto e não foi possível mostrar o convite. Peça o link de novo a quem enviou.',
       old: 'Este convite começou há mais de 30 dias e não pode mais ser aceito. Você pode começar o mesmo plano por conta própria nos planos de leitura do app.',
       foot: 'Esta página não usa cookies nem rastreadores.',
-      plans: { bible1y: 'Bíblia em um ano', nt90: 'Novo Testamento em 90 dias', gospels40: 'Os Evangelhos em 40 dias', psapro60: 'Salmos e Provérbios em 60 dias', bible1c: 'Um capítulo por dia', bible2c: 'Dois capítulos por dia' } },
+      plans: { bible1y: 'Bíblia em um ano', nt90: 'Novo Testamento em 90 dias', gospels40: 'Os Evangelhos em 40 dias', psapro60: 'Salmos e Provérbios em 60 dias', bible1c: 'Um capítulo por dia', bible2c: 'Dois capítulos por dia', mcheyne: 'Plano M’Cheyne: a Bíblia em um ano', mcheyned: 'Plano M’Cheyne: a Bíblia em um ano' } },
     zh: { app: 'Brookleaf', tag: '读经应用 · Android', doc: 'Brookleaf · 一起读经邀请',
       withG: function (g) { return '“' + g + '”邀请你一起读经'; }, noG: '有人邀请你一起读圣经',
       lp: '读经计划', ls: '开始日期',
@@ -172,7 +172,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       bad: '邀请链接似乎不完整，无法显示邀请内容。请向发送的人再要一次链接。',
       old: '这个邀请开始已超过30天，现在无法接受。你可以在应用的读经计划中自己开始同一个计划。',
       foot: '本页面不使用 Cookie，也不使用跟踪工具。',
-      plans: { bible1y: '一年读完圣经', nt90: '90天读完新约', gospels40: '40天读完四福音', psapro60: '60天读完诗篇与箴言', bible1c: '每天一章', bible2c: '每天两章' } },
+      plans: { bible1y: '一年读完圣经', nt90: '90天读完新约', gospels40: '40天读完四福音', psapro60: '60天读完诗篇与箴言', bible1c: '每天一章', bible2c: '每天两章', mcheyne: '麦琴一年读经计划', mcheyned: '麦琴一年读经计划' } },
     zht: { app: 'Brookleaf', tag: '讀經應用程式 · Android', doc: 'Brookleaf · 一起讀經邀請',
       withG: function (g) { return '「' + g + '」邀請你一起讀經'; }, noG: '有人邀請你一起讀聖經',
       lp: '讀經計畫', ls: '開始日期',
@@ -184,7 +184,7 @@ footer{margin:1.25rem .25rem 0;font-size:.85rem;color:#4d5a50;text-align:center}
       bad: '邀請連結似乎不完整，無法顯示邀請內容。請向傳送的人再要一次連結。',
       old: '這個邀請開始已超過30天，現在無法接受。你可以在應用程式的讀經計畫中自己開始同一個計畫。',
       foot: '本頁面不使用 Cookie，也不使用追蹤工具。',
-      plans: { bible1y: '一年讀完聖經', nt90: '90 天讀完新約', gospels40: '40 天讀完四福音', psapro60: '60 天讀完詩篇和箴言', bible1c: '每天一章', bible2c: '每天兩章' } }
+      plans: { bible1y: '一年讀完聖經', nt90: '90 天讀完新約', gospels40: '40 天讀完四福音', psapro60: '60 天讀完詩篇和箴言', bible1c: '每天一章', bible2c: '每天兩章', mcheyne: '麥琴一年讀經計畫', mcheyned: '麥琴一年讀經計畫' } }
   };
   var HTML_LANG = { ko: 'ko', en: 'en', ja: 'ja', es: 'es', pt: 'pt', zh: 'zh-Hans', zht: 'zh-Hant' };
   var DATE_LOC = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', es: 'es', pt: 'pt-BR', zh: 'zh-CN', zht: 'zh-TW' };
