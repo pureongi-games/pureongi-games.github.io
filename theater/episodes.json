@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-29T02:58:33Z",
+ "updated": "2026-12-29T05:51:09Z",
  "unlockAds": 2,
  "episodes": [
   {
@@ -115,6 +115,63 @@
     "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/bdd867eac8/thumb.pt.jpg",
     "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/bdd867eac8/thumb.zh.jpg",
     "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-002/bdd867eac8/thumb.zht.jpg"
+   }
+  },
+  {
+   "id": "gen-003",
+   "order": 3,
+   "testament": "OT",
+   "series": "genesis",
+   "free": false,
+   "title": {
+    "ko": "첫 죄와 약속",
+    "en": "The First Sin and the Promise",
+    "es": "El primer pecado y la promesa",
+    "pt": "O primeiro pecado e a promessa",
+    "zh": "最初的罪与应许",
+    "zht": "最初的罪與應許"
+   },
+   "passages": [
+    {
+     "book": "gen",
+     "from": [
+      3,
+      1
+     ],
+     "to": [
+      3,
+      24
+     ],
+     "focus": [
+      3,
+      15
+     ]
+    }
+   ],
+   "duration": 174,
+   "thumb": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.jpg",
+   "video": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/ko.mp4",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/en.mp4",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/es.mp4",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/pt.mp4",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/zh.mp4",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/zht.mp4"
+   },
+   "youtube": {
+    "ko": null,
+    "en": null
+   },
+   "publishedAt": "2027-01-02T10:00:00Z",
+   "openAt": "2027-01-09T10:00:00Z",
+   "state": "published",
+   "thumbs": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.ko.jpg",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.en.jpg",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.es.jpg",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.pt.jpg",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.zh.jpg",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.zht.jpg"
    }
   },
   {
