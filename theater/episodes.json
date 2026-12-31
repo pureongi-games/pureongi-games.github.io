@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-29T05:51:09Z",
+ "updated": "2026-12-31T17:15:39Z",
  "unlockAds": 2,
  "episodes": [
   {
@@ -172,6 +172,63 @@
     "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.pt.jpg",
     "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.zh.jpg",
     "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-003/1200b56050/thumb.zht.jpg"
+   }
+  },
+  {
+   "id": "gen-004",
+   "order": 4,
+   "testament": "OT",
+   "series": "genesis",
+   "free": false,
+   "title": {
+    "ko": "가인과 아벨",
+    "en": "Cain and Abel",
+    "es": "Caín y Abel",
+    "pt": "Caim e Abel",
+    "zh": "该隐与亚伯",
+    "zht": "該隱與亞伯"
+   },
+   "passages": [
+    {
+     "book": "gen",
+     "from": [
+      4,
+      1
+     ],
+     "to": [
+      4,
+      16
+     ],
+     "focus": [
+      4,
+      9
+     ]
+    }
+   ],
+   "duration": 174,
+   "thumb": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/thumb.jpg",
+   "video": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/ko.mp4",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/en.mp4",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/es.mp4",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/pt.mp4",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/zh.mp4",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/zht.mp4"
+   },
+   "youtube": {
+    "ko": null,
+    "en": null
+   },
+   "publishedAt": "2027-01-05T10:00:00Z",
+   "openAt": "2027-01-12T10:00:00Z",
+   "state": "published",
+   "thumbs": {
+    "ko": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/thumb.ko.jpg",
+    "en": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/thumb.en.jpg",
+    "es": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/thumb.es.jpg",
+    "pt": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/thumb.pt.jpg",
+    "zh": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/thumb.zh.jpg",
+    "zht": "https://pub-d86db0a983bb41edaca023be67479107.r2.dev/theater/gen-004/462e4c7a23/thumb.zht.jpg"
    }
   },
   {
